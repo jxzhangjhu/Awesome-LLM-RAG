@@ -339,6 +339,10 @@ Manning - Mar 2026. [[Book](https://www.manning.com/books/evaluation-and-alignme
 *Neeraj Patty* \
 IJCESEN 2026. [[Paper](https://doi.org/10.22399/ijcesen.4869)][[Github](https://github.com/neerazz/embedguard)] - Evaluates and defends RAG pipelines against adversarial embedding attacks via cross-layer detection and cryptographic provenance attestation. MIT-licensed.
 
+**Over-Searching in Search-Augmented Large Language Models** \
+*Roy Xie, Deepak Gopinath, David Qiu, Dong Lin, Haitian Sun, Saloni Potdar, Bhuwan Dhingra* \
+EACL 2026. [[Paper](https://arxiv.org/abs/2601.05503)][[ACL Anthology](https://aclanthology.org/2026.eacl-long.361/)][[Github](https://github.com/apple/ml-over-searching)] - Systematically evaluates unnecessary search invocation in search-augmented LLMs across query types, model families, retrieval noise, and multi-turn conversations, introducing the Tokens Per Correctness (TPC) metric and OverSearchQA benchmark.
+
 
 ## RAG Optimization
 
