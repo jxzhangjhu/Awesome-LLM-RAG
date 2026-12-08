@@ -58,6 +58,7 @@ We strongly encourage the researchers that want to promote their fantastic work 
 - [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
 - [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline. Visual dashboard, one-click install, skill doctor, auto-update.
 - [RAG Techniques](https://github.com/NirDiamant/RAG_Techniques) - 35+ runnable Jupyter-notebook tutorials covering advanced RAG techniques: chunking, query transformation/HyDE, reranking, self-RAG, graph RAG, and evaluation.
+- [PageVM](https://github.com/yichen11818/pagevm) - Zero-chunk, zero-vector virtual memory engine and 17-tool MCP server in pure Rust (MIT, ~7.5 MiB single binary). Compresses corpora into a lossless FM-Index self-index (~39–42% of raw size, SHA-256 verified export) with demand-paged `mmap` structural page tables (1.8–2.8 ms open), microsecond `O(|pattern|)` exact/CJK search, verbatim quote verification, built-in `.docx` extraction, and MemR³ context GC.
 **Personalized Generative AI**  
 *Zheng Chen, Ziyan Jiang, Fan Yang, Zhankui He, Yupeng Hou, Eunah Cho, Julian McAuley, Aram Galstyan, Xiaohua Hu, Jie Yang*  
 CIKM 23 – Oct 2023 [[link](https://sites.google.com/view/pgai2023/home)]
