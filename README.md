@@ -143,6 +143,16 @@ arXiv 2023. [[Paper](https://arxiv.org/abs/2309.01431)][[Github](https://github.
 EMNLP 2025. [[Paper](https://aclanthology.org/2025.emnlp-main.739/)][[Github](https://github.com/ANGEL-NTU/ESGenius)][[Dataset](https://huggingface.co/datasets/cy0307/ESGenius)] \
 2 Jun 2025 
 
+**ScIRGen: Synthesize Realistic and Large-Scale RAG Dataset for Scientific Research** \
+*Junyong Lin, Lu Dai, Ruiqian Han, Yijie Sui, Ruilin Wang, Xingliang Sun, Qinglin Wu, Min Feng, Hao Liu, Hui Xiong* \
+KDD 2025. [[Paper](https://arxiv.org/abs/2506.11117)][[Github](https://github.com/ScIRGen/ScIRGen)] \
+9 Jun 2025
+
+**LLM-Oriented Information Retrieval: A Denoising-First Perspective** \
+*Lu Dai, Liang Sun, Fanpu Cao, Ziyang Rao, Cehao Yang, Hao Liu, Hui Xiong* \
+SIGIR 2026. [[Paper](https://arxiv.org/abs/2605.00505)] \
+1 May 2026
+
 **MultiHaystack: Benchmarking Multimodal Retrieval and Reasoning over 40K Images, Videos, and Documents** \
 *Dannong Xu, Zhongyu Yang, Jun Chen, Yingfang Yuan, Ming Hu, Lei Sun, Luc Van Gool, Danda Pani Paudel, Chun-Mei Feng* \
 ECCV 2026. [[Paper](https://arxiv.org/abs/2603.05697)][[Github](https://github.com/Danielxu0208/MultiHaystack)][[Dataset](https://huggingface.co/datasets/DanielXu0208/MultiHaystack_Full)] \
@@ -260,6 +270,10 @@ ICML 2026 [[Paper](https://arxiv.org/abs/2509.24621)][[Github](https://github.co
 *Sungguk Cha, DongWook Kim, Mintae Kim, Youngsub Han, Byoung-Ki Jeon, Sangyeob Lee* \
 arXiv - Jan 2026 [[Paper](https://arxiv.org/abs/2601.07125)]
 
+**Improve Dense Passage Retrieval with Entailment Tuning** \
+*Lu Dai, Hao Liu, Hui Xiong* \
+EMNLP 2024 - Oct 2024 [[Paper](https://arxiv.org/abs/2410.15801)] [[Code](https://github.com/stellaludai/EntailmentTuning)]
+
 **RegaVAE: A Retrieval-Augmented Gaussian Mixture Variational Auto-Encoder for Language Modeling** \
 *Jingcheng Deng, Liang Pang, Huawei Shen, Xueqi Cheng* \
 EMNLP 2023 - Oct 2023 [[Paper](https://arxiv.org/abs/2310.10567)][[Github](https://github.com/TrustedLLM/RegaVAE)] 
@@ -323,6 +337,10 @@ arXiv - Oct 2026 [[Paper](https://arxiv.org/abs/2610.29722)] [[Code](https://git
 **Do Current Retrievers Cover All the Evidence? A Controlled Study of Conjunctive Cross-Page Retrieval** \
 *Sungguk Cha, DongWook Kim, Mintae Kim, Youngsub Han, Byoung-Ki Jeon, Sangyeob Lee* \
 arXiv - Jul 2026 [[Paper](https://arxiv.org/abs/2607.24165)] [[Code](https://github.com/sunggukcha/n_clue)]
+
+**SePer: Measure Retrieval Utility Through The Lens Of Semantic Perplexity Reduction** \
+*Lu Dai, Yijie Xu, Jinhui Ye, Hao Liu, Hui Xiong* \
+ICLR 2025 - Mar 2025 [[Paper](https://arxiv.org/abs/2503.01478)] [[Code](https://github.com/sepermetric/seper)]
 
 **ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems** \
 *Jon Saad-Falcon, Omar Khattab, Christopher Potts, Matei Zaharia* \
