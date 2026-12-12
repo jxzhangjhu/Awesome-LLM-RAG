@@ -342,6 +342,10 @@ IJCESEN 2026. [[Paper](https://doi.org/10.22399/ijcesen.4869)][[Github](https://
 
 ## RAG Optimization
 
+**Ontology-RAG: Zero-LLM-Index Subject–Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning** \
+*Qunhui Zhang* \
+arXiv - Dec 2026 [[Paper](https://arxiv.org/abs/2612.05414)][[Github](https://github.com/WillCaptain/Ontology-RAG)]
+
 **Hi-Q: Hierarchical Evidence-guided Query Refinement for Multi-Hop Question Answering** \
 *Jueun Kim, Sungho Park, Wook-Shin Han* \
 NeurIPS 2026 - Aug 2026 [[Paper](https://arxiv.org/abs/2608.30468)][[Github](https://github.com/juevn/Hi-Q)][[Project](https://hi-q-project.github.io/)]
