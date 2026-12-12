@@ -346,6 +346,10 @@ IJCESEN 2026. [[Paper](https://doi.org/10.22399/ijcesen.4869)][[Github](https://
 *Jueun Kim, Sungho Park, Wook-Shin Han* \
 NeurIPS 2026 - Aug 2026 [[Paper](https://arxiv.org/abs/2608.30468)][[Github](https://github.com/juevn/Hi-Q)][[Project](https://hi-q-project.github.io/)]
 
+**CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring** \
+*Xuan Lu, Haohang Huang, Yingqi Fan, Junlong Tong, Yuxuan Zhang, Ping Nie, Rui Meng, Xiaoyu Shen* \
+arXiv - Jun 2026 [[Paper](https://arxiv.org/abs/2606.11700)]
+
 **Annotation-Free Reinforcement Learning Query Rewriting via Verifiable Search Reward** \
 *Sungguk Cha, DongWook Kim, Taeseung Hahn, Mintae Kim, Youngsub Han, Byoung-Ki Jeon* \
 arXiv - Jul 2025 [[Paper](https://arxiv.org/abs/2507.23242)]
