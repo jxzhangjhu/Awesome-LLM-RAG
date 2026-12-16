@@ -146,6 +146,10 @@ DiamantAI - 2025 [[link](https://diamant-ai.com/rag-made-simple)]
 *koe*  
 [[link](https://llmknowledge.pages.dev)]
 
+**The AI Engineer's Field Guide** (Free eBook)  
+*Purple Maple (王紫楓)*  
+Free 10-chapter online handbook covering hybrid BM25 + vector RAG, RRF reranking, FSM AI agents, MCP, evaluation, and tested Python 3.12 Colab notebooks [[link](https://ai-purplemaple.com/learn/en/books/ai-engineering/)]
+
 # Papers 
 
 ## Survey and Benchmark 
