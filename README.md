@@ -332,6 +332,10 @@ Simulation of Conversational Intelligence in Chat, EACL 2024 [[Paper](https://ar
 
 ## RAG Long-text and Memory
 
+**EviLoom: Query-Time Evidence Weaving from Multimodal Memory** \
+*Dannong Xu, Xinjiang Wang, Jinglu Wang, Zongyu Guo, Yan Lu* \
+arXiv - Dec 2026 [[paper](https://arxiv.org/abs/2612.26268)] [[GitHub](https://github.com/Danielxu0208/EviLoom)]
+
 **LLM Orchestration with Geometry-Aware Memory** \
 *Dhruv Mojila* \
 ICBDML 2026 - Feb 2026 [[paper](https://doi.org/10.1109/ICBDML68582.2026.11544690)] [[GitHub](https://github.com/dhruvmojila/poincare-memory)]
