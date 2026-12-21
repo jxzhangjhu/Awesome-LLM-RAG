@@ -354,6 +354,10 @@ arXiv - Oct 2023 [[Paper](https://arxiv.org/abs/2310.12150)]
 
 ## RAG Evaluation
 
+**AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** \
+*Sungguk Cha* \
+arXiv - Dec 2026 [[Paper](https://arxiv.org/abs/2612.30293)] [[Code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts)] [[Data](https://huggingface.co/datasets/sungguk/aicc-bench)]
+
 **Retrieval Augmented Generation Compositionality** \
 *Ido Levy, Segev Shlomov, Leshem Choshen* \
 arXiv - Oct 2026 [[Paper](https://arxiv.org/abs/2610.29722)] [[Code](https://github.com/dolev31/lasagna)]
