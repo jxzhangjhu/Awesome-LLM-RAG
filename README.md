@@ -347,6 +347,7 @@ Simulation of Conversational Intelligence in Chat, EACL 2024 [[Paper](https://ar
 - [EdgarProof](https://github.com/l0K1ngg/edgarproof) - Open-source auditable agentic RAG and MCP server for SEC 10-K filings with local hybrid search (BM25 + bge-small RRF), character-span citations, claim-level verification, exact XBRL financial facts routing, and a 126-question golden evaluation set.
 - [SearchApi](https://www.searchapi.io/docs/google) - Search API for RAG pipelines and AI agents: Google web results (plus News, Scholar, Maps, Shopping, Jobs and more), Bing, YouTube and Amazon, returned as JSON with titles, URLs and snippets. Also a hosted MCP server at https://www.searchapi.io/mcp.
 - [AISearch.sh](https://aisearch.sh/) - Curated developer directory of 34 AI search engines, web-search APIs for agents, RAG search tools, and web crawlers with head-to-head comparisons.
+- [NestDaddy](https://nestdaddy.com/serp-api) - Search API with its own crawler. JSON results and live news for grounding answers, plus clean page text when a snippet is not enough.
 ## RAG Long-text and Memory
 
 **EviLoom: Query-Time Evidence Weaving from Multimodal Memory** \
