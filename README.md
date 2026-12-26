@@ -329,6 +329,7 @@ Simulation of Conversational Intelligence in Chat, EACL 2024 [[Paper](https://ar
 - [Stipple](https://www.stipple.sh) - Hosted MCP document-trust gate for RAG pipelines: forensic authenticity signals on ingested documents (risk bands + per-signal tamper evidence), grounded field extraction (missing values abstain as `not_found` rather than hallucinating), and AI-written-text detection. Filter tampered or synthetic sources before they enter the index. Free anonymous tier; [GitHub](https://github.com/Sketchjar/stipple-mcp).
 - [SpecStream](https://specstream.ai) - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 - [Keenable](https://docs.keenable.ai) - Web search and page fetch API for RAG pipelines and AI agents: ranked results with URLs and snippets, and pages returned as clean markdown. Python and TypeScript SDKs, a CLI, and a hosted MCP server.
+- [WikiVectors](https://wikivectors.com) - Hourly-fresh English Wikipedia search, cited answers, infobox facts, tables, and change feed for RAG pipelines and AI agents, with revision permalinks (CC BY-SA 4.0). Hybrid dense + lexical + reranked retrieval, Python/JS/Go SDKs, LangChain/LlamaIndex/Haystack/CrewAI/Dify integrations, and a hosted Streamable HTTP MCP server (`https://wikivectors.com/mcp`, OAuth 2.1 at `/mcp/connect`). 1,000 free calls/month, then $1/1,000 prepaid; [Docs](https://wikivectors.com/docs/mcp).
 
 ## RAG Long-text and Memory
 
