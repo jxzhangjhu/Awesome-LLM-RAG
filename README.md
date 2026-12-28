@@ -411,6 +411,8 @@ IJCESEN 2026. [[Paper](https://doi.org/10.22399/ijcesen.4869)][[Github](https://
 *Roy Xie, Deepak Gopinath, David Qiu, Dong Lin, Haitian Sun, Saloni Potdar, Bhuwan Dhingra* \
 EACL 2026. [[Paper](https://arxiv.org/abs/2601.05503)][[ACL Anthology](https://aclanthology.org/2026.eacl-long.361/)][[Github](https://github.com/apple/ml-over-searching)] - Systematically evaluates unnecessary search invocation in search-augmented LLMs across query types, model families, retrieval noise, and multi-turn conversations, introducing the Tokens Per Correctness (TPC) metric and OverSearchQA benchmark.
 
+**agentest: Offline Testing for Agentic RAG and AI Agents** \
+*AiEnsured* [[Github](https://github.com/srpadmanabhuni/agentest)] - AiEnsured agentest, an Agentic AI Testing platform, checks recorded agent traces, including retrieval and tool calls, with deterministic offline rules.
 
 ## RAG Optimization
 
